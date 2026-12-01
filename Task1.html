@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Task1</title>
+</head>
+<body>
+    <!--Question1-->
+    <button onclick="Time1()">Time??</button>
+    <br>
+    <br>
+    <!--Question2-->
+    <button onclick="greatervalue2()">Greater Value</button>
+    <br>
+    <br>
+  <!--Question3-->
+    <button onclick="FindInt1()">Find Integer</button>
+    <br>
+    <br>
+    <!--Question4-->
+    <button onclick="ArrInteger()">ArrInteger</button>
+    <br>
+    <br>
+    <!--Question5-->
+    <button onclick="evenorodd()">evenorodd</button>
+     <!--Question6-->
+<br>
+<br>
+
+    <script>
+        //Question2//
+        function greatervalue2(){
+           let p1=parseInt(prompt('Enter a number1'));
+           let p2=parseInt(prompt('Enter a number2'));
+if(p1>p2){
+    document.write(`${p1} is a greater value`)
+}
+    else if(p1<p2){
+        document.write(`${p2} is a greater value`)
+    }
+    else
+    {
+        document.write(`${p1}, ${p2} are a equal`)
+    }
+}
+//Question1//
+        function Time1(){
+            let T1=parseInt(prompt('Enter Hours'));
+            let T2= parseInt(prompt('Enter Minutes'));
+            if(T1<=12 && T2<=60){
+            document.write(`${T1}:${T2} Good Morning!`);
+            }
+            else if(T1>=12 && T1<=16 && T2<=60){
+                document.write(`${T1}:${T2}, Good Afternoon!`)
+            }
+            else if(T1>=16 && T1<=20 && T2<=60){
+                  document.write(`${T1}:${T2}, Good Evening!`)
+            }
+            else if (T1>=20 && T1<=23 && T2<=60){
+                document.write(`${T1}:${T2}, Good Night!`)
+            }
+            else
+        {}
+        }
+        //Question3//
+function FindInt1(){
+    let I1=parseInt(prompt('Enter I1'));
+   
+    if (I1>0){
+        document.write(`${I1} is Positive Number`);
+    }
+    else if (I1<0){
+        document.write(`${I1} is Negative Number`);
+    }
+    else{
+        document.write(`${I1} is Zero`);
+    }
+}
+
+//Question4//
+function ArrInteger(){
+let a = [3, -4, 5, -7, 6, 8, -20, -10,9,-16,14];
+
+let Poscount = 0;
+let negcount = 0;
+
+for (let i = 0; i < a.length; i++) {
+    if (a[i] > 0) {
+        Poscount++;
+    }
+    else if (a[i] < 0) {
+        negcount++;
+    }
+}
+document.write(`Positive numbers count: ${Poscount}<br>`);
+document.write(`Negative numbers count: ${negcount}`);
+}
+//Question5//
+function evenorodd(){
+    let i=0;
+   for(i=0;i<=15;i++)
+    if(i%2==0){
+        document.write(`${i} is an Even Number<br>`);
+        document.write(`we will discuss iterative statements in our  class<br>`);
+
+    }
+    else{document.write(`${i} is an odd Number<br>`);
+        document.write(`we will discuss iterative statements in our  class<br>`);
+
+    }
+}
+//Question6//
+function marksaverage(s1,s2,s3,s4,s5){
+    let sum=s1+s2+s3+s4+s5;
+    let avg=sum/5;
+    document.write(`Average marks of Five Students is ${avg}<br>`);
+}
+marksaverage(56,67,88,95,35);
+marksaverage(75,86,49,89,96)
+    </script>
+</body>
+</html>
